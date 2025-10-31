@@ -1,9 +1,15 @@
 {
-  "name": "csprep",
+  "name": "prepify",
   "workspaces": [
     "server",
     "client"
   ],
+
+  {
+  "private": true,
+  "workspaces": ["packages/*"]
+},
+
   "version": "1.0.0",
   "description": "This is a exam preperation site",
   "main": "index.js",
