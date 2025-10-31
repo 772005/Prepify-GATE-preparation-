@@ -1,0 +1,18 @@
+# Netlify configuration for Prepify-GATE-preparation-
+# Publishes the `client/` folder. If you later add Netlify Functions, place them in netlify/functions.
+
+[build]
+  # This project serves static files from client/. No build command by default.
+  # If you add a build step (webpack, gulp, parcel, etc) change `command` accordingly.
+  command = ""
+  publish = "client"
+  functions = "netlify/functions"
+
+[context.production.environment]
+# Add any environment variables needed at build time here. Example:
+# API_URL = "https://api.example.com"  # set if your client calls a separate backend
+
+[dev]
+  # Local dev server can serve the client folder
+  command = ""
+  publish = "client"
